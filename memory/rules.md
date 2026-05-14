@@ -1,0 +1,42 @@
+# Swedish OS Rules
+
+## Philosophy
+
+- Speaking and listening come first.
+- Use real Swedish from real contexts.
+- Prefer daily repetition over heroic study days.
+- Grammar is repaired through output, not isolated drills.
+- Confidence matters because conversation requires speed.
+
+## Difficulty Rule
+
+Target 75-85% comprehension.
+
+- Above 90%: make it harder tomorrow.
+- 75-85%: stay near this level.
+- Below 70%: simplify tomorrow, add transcript/subtitles, repeat more.
+
+## Daily Minimum
+
+If time is short, do only this:
+
+1. Speak Swedish for 10 minutes.
+2. Listen to Swedish for 10 minutes.
+3. Write a 5-line log in `logs/YYYY-MM-DD.md`.
+
+## No-Planning Rule
+
+The learner should not decide what to study. Run the scripts, open `plans/today.md`, follow the instructions, and log what happened.
+
+## Log Rule
+
+Every evening log should include:
+
+- Minutes spoken
+- Minutes listened
+- Confidence from 1-5
+- Comprehension from 1-5
+- Three Swedish sentences
+- Stuck words or phrases
+- One thing that felt easier
+

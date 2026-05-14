@@ -1,0 +1,187 @@
+:root {
+  color-scheme: light;
+  --ink: #16201d;
+  --muted: #5d6b66;
+  --line: #d8e0dc;
+  --paper: #fbfcfa;
+  --panel: #ffffff;
+  --green: #2d7d62;
+  --blue: #3267a8;
+  --gold: #b27817;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+main {
+  width: min(1040px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 40px 0;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--line);
+}
+
+header p {
+  margin: 0;
+  color: var(--green);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+}
+
+h1 {
+  margin: 0;
+  max-width: 720px;
+  font-size: clamp(2rem, 5vw, 4.2rem);
+  line-height: 1;
+  letter-spacing: 0;
+}
+
+a {
+  color: var(--blue);
+  font-weight: 700;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  margin: 28px 0;
+}
+
+.metric,
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.metric {
+  min-height: 112px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.metric span,
+footer {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.metric strong {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.panel {
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+h2 {
+  margin: 0 0 16px;
+  font-size: 1.05rem;
+}
+
+.legend {
+  display: flex;
+  gap: 18px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.legend span::before,
+.legend em::before {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 6px;
+  border-radius: 2px;
+}
+
+.legend span::before {
+  background: var(--green);
+}
+
+.legend em::before {
+  background: var(--gold);
+}
+
+.legend em {
+  font-style: normal;
+}
+
+.bars {
+  min-height: 160px;
+  display: flex;
+  align-items: end;
+  gap: 8px;
+  padding-top: 18px;
+}
+
+.bar {
+  flex: 1;
+  min-width: 18px;
+  height: 140px;
+  display: flex;
+  align-items: end;
+  gap: 3px;
+  border-bottom: 1px solid var(--line);
+}
+
+.bar span,
+.bar em {
+  flex: 1;
+  min-height: 3px;
+  border-radius: 3px 3px 0 0;
+}
+
+.bar span {
+  background: var(--green);
+}
+
+.bar em {
+  background: var(--gold);
+}
+
+ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+li {
+  margin: 8px 0;
+}
+
+footer {
+  margin-top: 24px;
+}
+
+@media (max-width: 620px) {
+  main {
+    width: min(100% - 20px, 1040px);
+    padding: 24px 0;
+  }
+
+  .metric {
+    min-height: 92px;
+  }
+}
+

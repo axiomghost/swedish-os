@@ -1,0 +1,59 @@
+# Vocabulary
+
+Add useful words from real sessions. Prefer phrases over isolated words.
+
+## High-Value Phrases
+
+| Swedish | English | Notes |
+|---|---|---|
+| Jag håller på med... | I am working on... | Useful for work and hobbies |
+| Det beror på... | It depends on... | Good hesitation bridge |
+| Jag skulle säga att... | I would say that... | Buys time naturally |
+| Det jag menar är... | What I mean is... | Repair phrase |
+| Kan du utveckla det? | Can you elaborate? | Workplace conversation |
+| Jag är inte helt säker, men... | I am not completely sure, but... | Confidence without perfection |
+| Å ena sidan... å andra sidan... | On one hand... on the other hand... | B1-B2 connector |
+| Det låter rimligt. | That sounds reasonable. | Meeting phrase |
+| Jag fastnade lite där. | I got a bit stuck there. | Speaking repair |
+| Om jag förstår dig rätt... | If I understand you correctly... | Workplace listening |
+
+## Topic Vocabulary
+
+### Climbing
+
+- klättring
+- bouldering
+- ledklättring
+- grepp
+- led
+- säkra
+- sele
+- svårighetsgrad
+- uthållighet
+
+### Tech and AI
+
+- artificiell intelligens
+- maskininlärning
+- grafikprogrammering
+- modell
+- träningsdata
+- prestanda
+- fördröjning
+- användargränssnitt
+- felsöka
+
+### Mobility
+
+- kollektivtrafik
+- pendla
+- försening
+- cykelbana
+- tågförbindelse
+- bilpool
+- laddstation
+
+## New Words From Logs
+
+Add new words here after evening sessions.
+
