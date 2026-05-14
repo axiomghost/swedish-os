@@ -7,7 +7,7 @@ A lightweight local system for moving from A2 Swedish toward conversational/work
 The main interface is now the mentor. Use one of these:
 
 ```powershell
-python scripts/mentor.py
+C:\Users\umarf\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe scripts/mentor.py
 ```
 
 or double-click:
