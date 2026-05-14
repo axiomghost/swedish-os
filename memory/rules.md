@@ -28,6 +28,17 @@ If time is short, do only this:
 
 The learner should not decide what to study. Run the scripts, open `plans/today.md`, follow the instructions, and log what happened.
 
+## Mentor-Orchestrator Rule
+
+Default interaction should happen through one mentor interface.
+
+- In chat, the learner says: `Mentor, I'm here.`
+- Locally, the learner runs: `python scripts/mentor.py`
+- The mentor gives one task at a time.
+- The mentor records answers in the correct markdown files.
+- The mentor updates weaknesses, vocabulary, state, recommendations, plan, and dashboard.
+- Manual file editing is a fallback, not the normal workflow.
+
 ## Log Rule
 
 Every evening log should include:
@@ -39,4 +50,3 @@ Every evening log should include:
 - Three Swedish sentences
 - Stuck words or phrases
 - One thing that felt easier
-

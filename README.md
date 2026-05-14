@@ -4,6 +4,22 @@ A lightweight local system for moving from A2 Swedish toward conversational/work
 
 ## Daily Use
 
+The main interface is now the mentor. Use one of these:
+
+```powershell
+python scripts/mentor.py
+```
+
+or double-click:
+
+```text
+Start-Mentor.cmd
+```
+
+The mentor asks one thing at a time, records your answers, gives quick feedback, assigns content, challenges your understanding, and updates the system.
+
+## Manual Fallback
+
 1. Open `plans/today.md`.
 2. Follow the morning, day, and evening instructions.
 3. Create a short log in `logs/YYYY-MM-DD.md`.
@@ -38,4 +54,3 @@ Then keep following the generated daily plans. Do not redesign the system unless
 ## Voice Practice
 
 Use the prompt in `prompts/speaking_prompts.md` with a voice conversation tool or tutor. The goal is not perfect Swedish; the goal is staying in Swedish under pressure.
-
