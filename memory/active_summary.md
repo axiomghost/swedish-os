@@ -24,6 +24,7 @@ This compact memory is the Mentor's first context. Raw logs stay detailed; this 
 - Total listening hours: 0.2
 - Total reading hours: 0.2
 - Learner found recall difficult but strongly endorsed repeated exposure and practical challenge as the right learning style.
+- Learner liked OpenAI Desktop voice practice when it felt like general everyday conversation; keep this as a recurring low-friction speaking mode.
 
 ## Active Priorities
 
