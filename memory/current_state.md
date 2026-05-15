@@ -1,6 +1,6 @@
 # Current State
 
-Date: 2026-05-14
+Date: 2026-05-15
 
 ## CEFR Estimate
 
@@ -12,13 +12,13 @@ Date: 2026-05-14
 
 ## Progress Metrics
 
-- Logged days: 0
-- Current streak: 0
-- Speaking hours: 0.0
-- Listening hours: 0.0
-- Average confidence: 0.0/5
-- Average comprehension: 0.0/5
-- Difficulty adjustment: hold
+- Logged days: 2
+- Current streak: 2
+- Speaking hours: 0.2
+- Listening hours: 0.2
+- Average confidence: 1.0/5
+- Average comprehension: 1.0/5
+- Difficulty adjustment: simplify
 
 ## Operating Target
 

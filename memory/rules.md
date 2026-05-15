@@ -39,6 +39,17 @@ Default interaction should happen through one mentor interface.
 - The mentor updates weaknesses, vocabulary, state, recommendations, plan, and dashboard.
 - Manual file editing is a fallback, not the normal workflow.
 
+## Memory Hygiene Rule
+
+Prevent drift by separating raw history from active coaching memory.
+
+- `logs/` stores raw session history.
+- `memory/active_summary.md` is the first file the mentor should use for current priorities.
+- `memory/weaknesses.md` stores recurring patterns only.
+- `memory/vocabulary.md` stores reusable chunks only.
+- Old one-off mistakes should not drive future lessons.
+- If a task does not improve speaking, listening, confidence, or real-world Swedish, it should not enter the core workflow.
+
 ## Log Rule
 
 Every evening log should include:

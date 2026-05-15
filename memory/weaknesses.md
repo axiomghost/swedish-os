@@ -6,9 +6,10 @@ This file is updated from logs. Keep it blunt and useful.
 
 | Weakness | Evidence | Priority | Next Drill |
 |---|---|---:|---|
-| spontaneous speech stalls | Seen 1 time(s) in logs or baseline | Medium | 60-second answers with no script. |
-| verb-second word order | Seen 1 time(s) in logs or baseline | Medium | Retell yesterday using time phrase first. |
-| listening speed | Seen 1 time(s) in logs or baseline | High | Repeat one native clip 3 times: gist, details, shadowing. |
+| prepositions | Seen 2 time(s) in logs or baseline | High | Collect 10 verb+preposition phrases from today's input. |
+| word order | Seen 1 time(s) in logs or baseline | Medium | Retell yesterday starting with a time phrase: Igar..., Efter jobbet... |
+| past tense | Seen 1 time(s) in logs or baseline | Medium | Describe 5 things you did, then 5 things you have done. |
+| hesitation | Seen 1 time(s) in logs or baseline | High | Answer 60-second prompts and use repair phrases instead of English. |
 
 ## Watchlist
 

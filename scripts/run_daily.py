@@ -8,6 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPTS = [
     "update_from_logs.py",
+    "compact_memory.py",
     "recommend_content.py",
     "generate_daily_plan.py",
     "build_dashboard.py",
@@ -24,4 +25,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-

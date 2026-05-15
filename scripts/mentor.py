@@ -104,6 +104,7 @@ def add_minutes(path: Path, label: str, minutes: int) -> None:
 def run_updates() -> None:
     for script in [
         "update_from_logs.py",
+        "compact_memory.py",
         "recommend_content.py",
         "generate_daily_plan.py",
         "build_dashboard.py",
@@ -113,8 +114,11 @@ def run_updates() -> None:
 
 def recap() -> None:
     state = read_text(MEMORY / "current_state.md")
+    active = read_text(MEMORY / "active_summary.md")
     cefr_line = next((line for line in state.splitlines() if line.startswith("- Overall:")), "- Overall: A2")
-    say(f"Välkommen tillbaka. {latest_previous_log()} Current estimate: {cefr_line.replace('- Overall:', '').strip()}. Today we keep the difficulty around 75-85% comprehension.")
+    focus_lines = [line for line in active.splitlines() if line.startswith("- ")][:3]
+    focus = " ".join(focus_lines) if focus_lines else "Focus: practical speaking and listening."
+    say(f"Välkommen tillbaka. {latest_previous_log()} Current estimate: {cefr_line.replace('- Overall:', '').strip()}. {focus}")
 
 
 def check_in(path: Path) -> None:

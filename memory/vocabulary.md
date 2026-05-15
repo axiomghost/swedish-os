@@ -57,3 +57,22 @@ Add useful words from real sessions. Prefer phrases over isolated words.
 
 Add new words here after evening sessions.
 
+## Mentor Additions - 2026-05-14
+
+- väldigt tufft på jobbet - very tough at work
+- Senare åt vi lunch - Later we ate lunch
+- Jag var lite trött eftersom... - I was a little tired because...
+
+## Mentor Additions - 2026-05-15
+
+- AI-agenter - AI agents
+- artificiell intelligens - artificial intelligence
+- jag bygger... - I build...
+- på min fritid - in my free time
+- skicka ansökningar - send applications
+- söka nya jobb - apply for new jobs
+- ett program som kan... - a program that can...
+- göra uppgifter åt mig - do tasks for me
+- utan min hjälp - without my help
+- automatiskt - automatically
+- komplicerade saker - complicated things

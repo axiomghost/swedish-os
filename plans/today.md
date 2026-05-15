@@ -1,8 +1,8 @@
-# Daily Plan - 2026-05-14
+# Daily Plan - 2026-05-15
 
 Estimated level: A2  
 Target difficulty: 75-85% comprehension  
-Difficulty mode: hold
+Difficulty mode: simplify
 
 ## Morning - 15 Minutes
 
@@ -21,13 +21,13 @@ Difficulty mode: hold
 
 Do 25-40 minutes:
 
-- Source: SVT Nyheter, SVT Play short clip, or Svenska med Kalle
-- Method: Subtitles first pass, no subtitles second pass.
+- Source: Radio Sweden pa latt svenska or 8 Sidor with transcript
+- Method: Use subtitles/transcript, then repeat once without reading.
 - Write 5 useful phrases in `memory/vocabulary.md`.
 
 ## Evening - Speaking Practice
 
-Do 25-35 minutes.
+Do 20-35 minutes.
 
 1. Warm-up: describe your day in Swedish for 3 minutes.
 2. Main topic: explain one technical or hobby topic simply.
@@ -37,7 +37,7 @@ Do 25-35 minutes.
 
 ## After Session
 
-Create `logs/2026-05-14.md`, then run:
+Create `logs/2026-05-15.md`, then run:
 
 ```powershell
 python scripts/update_from_logs.py
