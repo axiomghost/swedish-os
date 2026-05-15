@@ -170,6 +170,56 @@ li {
   margin: 8px 0;
 }
 
+.table-wrap {
+  overflow-x: auto;
+}
+
+.tracker {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  min-width: 720px;
+}
+
+.tracker th,
+.tracker td {
+  border: 1px solid var(--line);
+  height: 38px;
+  text-align: center;
+  font-size: 0.88rem;
+}
+
+.tracker th {
+  color: var(--muted);
+  font-weight: 700;
+  background: #f3f6f4;
+}
+
+.tracker tbody th {
+  color: var(--ink);
+  font-weight: 600;
+  text-align: left;
+  padding: 0 10px;
+  width: 140px;
+}
+
+.tracker td.done {
+  color: var(--panel);
+  background: var(--green);
+  font-weight: 800;
+}
+
+.tracker td.blank {
+  background: #fbfcfa;
+}
+
+.tracker-panel h2::after {
+  content: "  X = done";
+  color: var(--muted);
+  font-size: 0.86rem;
+  font-weight: 500;
+}
+
 footer {
   margin-top: 24px;
 }
@@ -184,4 +234,3 @@ footer {
     min-height: 92px;
   }
 }
-
