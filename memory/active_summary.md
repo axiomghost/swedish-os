@@ -19,26 +19,32 @@ This compact memory is the Mentor's first context. Raw logs stay detailed; this 
 
 ## Recent Signal
 
-- Latest log: 2026-05-15 with 5 speaking minutes, 0 listening minutes, confidence 1/5, comprehension 1/5.
+- Latest log: 2026-05-15 with 5 speaking minutes, 0 listening minutes, 10 reading minutes, confidence 2/5, comprehension 2/5.
 - Total speaking hours: 0.2
 - Total listening hours: 0.2
-- Total reading hours: 0.1
+- Total reading hours: 0.2
+- Learner found recall difficult but strongly endorsed repeated exposure and practical challenge as the right learning style.
 
 ## Active Priorities
 
+- nature and safety reading comprehension: Review: `försiktig`, `Var försiktig i naturen`, `djur kan bli arga`, `komma för nära`.
 - workplace and job-search chunks: Practice: `på jobbet`, `till jobbet`, `mina kollegor`, `skicka ansökningar`, `söka jobb`.
 - technical English fallback: Explain one technical idea using Swedish chunks: `ett program som kan`, `utan min hjälp`, `automatiskt`.
 - verb-second word order after time phrases: Use 5 time-first sentences: `Igår vaknade jag`, `Senare åt vi`, `Efter det åkte jag`.
 - past tense for daily routines: Retell yesterday using only past tense: `vaknade`, `duschade`, `åt`, `åkte`, `träffade`.
-- Swedish language and free-time phrases: Repeat: `Jag lär mig svenska på min fritid` in 3 variations.
+- motivation and efficient learning chunks: Practice: `Jag har lite tid`, `Jag måste lära mig effektivt`, `på kortare tid`, `jag blir otålig`.
 
 ## Do Not Drift
 
 - Do not turn sessions into grammar lectures.
 - Do not assign passive content without a follow-up challenge.
+- Do not assign vague input sources. Use a specific item, or ask for exact title/link before judging comprehension.
+- Do not pretend to judge comprehension of unseen audio/video. If the item is inaccessible, test Swedish output honestly and ask for more source detail.
 - Do not store every typo as a permanent weakness.
 - Do not make the learner organize files manually.
 - Always give one task, wait, correct, record, then continue.
+- Learner dislikes school-style/easy-reader study; prefer practical, challenging, mentor-like tasks with immediate use.
+- End sessions decisively after warm-up, challenge, input, comprehension check, and wrap-up. Do not let chat continue indefinitely.
 
 ## Memory Hygiene Rule
 

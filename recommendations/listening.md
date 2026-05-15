@@ -26,3 +26,6 @@ Target: 75-85% comprehension. Repeat short items often.
 3. Third pass: shadow 30-60 seconds aloud.
 4. Log comprehension 1-5.
 
+## Mentor Verification Rule
+
+For coached sessions, do not use only a broad homepage. Use one exact episode/article/video URL and title. If the mentor cannot access the content, paste a short excerpt or choose a reading item with visible text.

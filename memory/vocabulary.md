@@ -76,3 +76,20 @@ Add new words here after evening sessions.
 - utan min hjälp - without my help
 - automatiskt - automatically
 - komplicerade saker - complicated things
+- ett system med AI-agenter - a system with AI agents
+- hjälpa mig att lära mig svenska - help me learn Swedish
+- fokusera på att öva - focus on practicing
+- min utveckling över tid - my progress over time
+- personer som kan prata bra svenska - people who can speak Swedish well
+- få fler möjligheter - get more opportunities
+- jag bor i Sverige - I live in Sweden
+- hitta fler kompisar - find more friends
+- på ett traditionellt sätt - in a traditional way
+- jag blir otålig - I get impatient
+- jag har lite tid - I have little time
+- lära mig effektivt på kortare tid - learn effectively in less time
+- lära mig snabbare - learn faster
+- försiktig - careful, cautious
+- Var försiktig i naturen - Be careful in nature
+- komma för nära - come too close
+- gröna platser - green places

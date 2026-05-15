@@ -16,8 +16,8 @@ Date: 2026-05-15
 - Current streak: 2
 - Speaking hours: 0.2
 - Listening hours: 0.2
-- Average confidence: 1.0/5
-- Average comprehension: 1.0/5
+- Average confidence: 1.5/5
+- Average comprehension: 1.5/5
 - Difficulty adjustment: simplify
 
 ## Operating Target

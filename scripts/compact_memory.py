@@ -47,6 +47,17 @@ PATTERNS = {
         r"\blära mig svensk\b",
         r"\bi mitt fritid\b",
     ],
+    "nature and safety reading comprehension": [
+        r"\bförsiktig\b",
+        r"\bförsktig\b",
+        r"\bförstiga\b",
+        r"\bnaturen\b",
+    ],
+    "motivation and efficient learning chunks": [
+        r"\botålig\b",
+        r"\beffek",
+        r"\bkortare tid\b",
+    ],
 }
 
 
@@ -57,6 +68,8 @@ DRILLS = {
     "technical English fallback": "Explain one technical idea using Swedish chunks: `ett program som kan`, `utan min hjälp`, `automatiskt`.",
     "kan + infinitive": "Make 6 sentences with `kan + infinitive`: `kan bygga`, `kan läsa`, `kan svara`.",
     "Swedish language and free-time phrases": "Repeat: `Jag lär mig svenska på min fritid` in 3 variations.",
+    "nature and safety reading comprehension": "Review: `försiktig`, `Var försiktig i naturen`, `djur kan bli arga`, `komma för nära`.",
+    "motivation and efficient learning chunks": "Practice: `Jag har lite tid`, `Jag måste lära mig effektivt`, `på kortare tid`, `jag blir otålig`.",
 }
 
 
@@ -77,8 +90,8 @@ def latest_signal(entries) -> str:
     comprehension = latest.comprehension or "?"
     return (
         f"Latest log: {latest.day.isoformat()} with {latest.speaking} speaking minutes, "
-        f"{latest.listening} listening minutes, confidence {confidence}/5, "
-        f"comprehension {comprehension}/5."
+        f"{latest.listening} listening minutes, {latest.reading} reading minutes, "
+        f"confidence {confidence}/5, comprehension {comprehension}/5."
     )
 
 
@@ -89,7 +102,7 @@ def main() -> None:
     for entry in recent:
         recent_counts.update(count_patterns(entry.text))
 
-    priorities = [item for item, count in recent_counts.most_common(5) if count > 0]
+    priorities = [item for item, count in recent_counts.most_common(6) if count > 0]
     if not priorities:
         priorities = [
             "verb-second word order after time phrases",
@@ -127,6 +140,7 @@ def main() -> None:
         f"- Total speaking hours: {speaking_hours:.1f}",
         f"- Total listening hours: {listening_hours:.1f}",
         f"- Total reading hours: {reading_hours:.1f}",
+        "- Learner found recall difficult but strongly endorsed repeated exposure and practical challenge as the right learning style.",
         "",
         "## Active Priorities",
         "",
@@ -141,9 +155,13 @@ def main() -> None:
             "",
             "- Do not turn sessions into grammar lectures.",
             "- Do not assign passive content without a follow-up challenge.",
+            "- Do not assign vague input sources. Use a specific item, or ask for exact title/link before judging comprehension.",
+            "- Do not pretend to judge comprehension of unseen audio/video. If the item is inaccessible, test Swedish output honestly and ask for more source detail.",
             "- Do not store every typo as a permanent weakness.",
             "- Do not make the learner organize files manually.",
             "- Always give one task, wait, correct, record, then continue.",
+            "- Learner dislikes school-style/easy-reader study; prefer practical, challenging, mentor-like tasks with immediate use.",
+            "- End sessions decisively after warm-up, challenge, input, comprehension check, and wrap-up. Do not let chat continue indefinitely.",
             "",
             "## Memory Hygiene Rule",
             "",
@@ -158,4 +176,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-

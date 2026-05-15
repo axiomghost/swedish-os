@@ -66,8 +66,20 @@ Store recurring issues in memory.
 
 When assigning content:
 
-1. Give one link.
-2. Give the exact viewing/listening/reading task.
-3. Ask the learner to report back.
-4. Challenge comprehension with 2-3 questions.
-5. Log time spent and summary.
+1. Give one specific item when possible, not a broad homepage.
+2. Prefer content with a title, article text, transcript, subtitles, or a stable URL the mentor can inspect.
+3. If a broad source is unavoidable, require the learner to send back the exact title and URL before comprehension checking.
+4. Give the exact viewing/listening/reading task.
+5. Ask the learner to report back with time spent, title, link, and a short Swedish summary.
+6. Challenge comprehension with 2-3 questions based on the actual item. If the mentor cannot access the item, say so and test only the learner's Swedish output plus self-reported details.
+7. Log time spent, title/link, summary, questions, and answers.
+
+## Input Verification Rule
+
+Do not pretend to judge comprehension of unseen audio/video. For proper coaching, one of these must be true:
+
+- The mentor can access the exact article/transcript/video page.
+- The learner provides the exact title/link and enough details to challenge.
+- The learner pastes a short excerpt or transcript segment.
+
+If none of these is true, switch to reading content with visible text instead of audio-only content.
