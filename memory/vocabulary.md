@@ -93,3 +93,16 @@ Add new words here after evening sessions.
 - Var försiktig i naturen - Be careful in nature
 - komma för nära - come too close
 - gröna platser - green places
+
+## Business Swedish - 2026-05-16
+
+- min affärsidé är att... - my business idea is to...
+- affärsidén stöds av... - the business idea is supported by...
+- rapporten visar att... - the report shows that...
+- brist på arbetskraft - labor shortage
+- rekryteringsproblem - recruitment problems
+- kompetensförsörjning - skills supply
+- efterfrågan på arbetskraft - demand for labor
+- teknisk konsulting - technical consulting
+- praktisk implementering av AI - practical implementation of AI
+- tydligt behov på marknaden - clear need in the market

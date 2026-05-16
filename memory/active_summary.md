@@ -25,8 +25,11 @@ This compact memory is the Mentor's first context. Raw logs stay detailed; this 
 - Total reading hours: 0.2
 - Learner found recall difficult but strongly endorsed repeated exposure and practical challenge as the right learning style.
 - Learner liked OpenAI Desktop voice practice when it felt like general everyday conversation; keep this as a recurring low-friction speaking mode.
+- 2026-05-16 temporary practical shift: use Swedish learning time for business research and Arbetsförmedlingen-ready market argumentation.
 
 ## Active Priorities
+
+- business argument Swedish: practice `Min affärsidé är att...`, `Affärsidén stöds av...`, `Rapporten visar att...`, `Det finns ett tydligt behov av...`.
 
 - nature and safety reading comprehension: Review: `försiktig`, `Var försiktig i naturen`, `djur kan bli arga`, `komma för nära`.
 - workplace and job-search chunks: Practice: `på jobbet`, `till jobbet`, `mina kollegor`, `skicka ansökningar`, `söka jobb`.
