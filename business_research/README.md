@@ -8,6 +8,7 @@ Purpose: collect credible, reviewer-friendly evidence for a technical consulting
 - `ai_and_digitalization_sweden.md` - Vinnova and Swedish AI/digitalization evidence.
 - `medicon_valley.md` - regional life science / Medicon Valley evidence.
 - `tillvaxtanalys_sector_growth.md` - economic-analysis support for AI, digitalization, productivity, and life science.
+- `almi_and_startup_funding.md` - Swedish SME financing patterns and Nordic startup funding comparables.
 - `global_edge_ai_iot.md` - global market evidence for AI, edge computing, and industrial IoT.
 - `af_business_argument.md` - draft argument text for Arbetsförmedlingen-style review.
 
