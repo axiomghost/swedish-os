@@ -7,6 +7,7 @@ Purpose: collect credible, reviewer-friendly evidence for a technical consulting
 - `arbetsformedlingen_evidence.md` - strongest labor-market evidence from Arbetsförmedlingen.
 - `ai_and_digitalization_sweden.md` - Vinnova and Swedish AI/digitalization evidence.
 - `medicon_valley.md` - regional life science / Medicon Valley evidence.
+- `tillvaxtanalys_sector_growth.md` - economic-analysis support for AI, digitalization, productivity, and life science.
 - `global_edge_ai_iot.md` - global market evidence for AI, edge computing, and industrial IoT.
 - `af_business_argument.md` - draft argument text for Arbetsförmedlingen-style review.
 
@@ -16,4 +17,3 @@ Purpose: collect credible, reviewer-friendly evidence for a technical consulting
 - Use exact numbers only when visible in a source page or public report.
 - Do not cite paid-report numbers unless the public summary shows the figure.
 - Keep Swedish phrases reusable for interviews and applications.
-

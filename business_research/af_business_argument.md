@@ -12,6 +12,8 @@ Det finns också starka regionala och nationella skäl att fokusera på AI och t
 
 Min geografiska position nära Malmö och Lund gör det möjligt att rikta tjänster mot både teknikföretag och life science/medtech-företag i regionen.
 
+Tillväxtanalys ger ytterligare stöd för affärsidén genom att beskriva AI som en generell teknologi med tillväxtpotential för svenska företag. Myndigheten pekar också på hinder som brist på kompetens, datahantering och regleringar. Detta stärker argumentet för praktisk teknisk konsulting som hjälper företag att omsätta AI och digitalisering till konkreta lösningar.
+
 ## Short English Version
 
 My business idea is to offer technical consulting in AI, automation, and software development to companies that need digitalization but lack in-house specialist competence.
@@ -24,6 +26,8 @@ There are also strong national and regional reasons to focus on AI and technical
 
 My location near Malmö and Lund makes it possible to target both technology companies and life science / medtech companies in the region.
 
+Tillväxtanalys adds economic-analysis support by describing AI as a general-purpose technology with growth potential for Swedish companies, while also identifying barriers such as lack of competence, data management, and regulation. This supports the need for practical technical consulting that helps firms turn AI and digitalization into concrete solutions.
+
 ## Evidence Table
 
 | Claim | Evidence | Source |
@@ -31,6 +35,7 @@ My location near Malmö and Lund makes it possible to target both technology com
 | There is shortage in Swedish data/IT roles | `data/it` is strongly characterized by labor shortage; several IT roles listed as `brist` | Arbetsförmedlingen 2025 |
 | Shortage is broad, not isolated | 53 shortage occupations; shortages in 14 of 19 occupational areas | Arbetsförmedlingen 2025 |
 | Swedish industry invests in advanced digitalization | 290 million SEK to 38 projects in 2025 | Vinnova |
+| AI has business growth/productivity potential | AI described as a general-purpose technology; competence, data, and regulation are barriers | Tillväxtanalys |
 | Sweden has public AI infrastructure investment | 100 million SEK to AI Sweden 2020-2024; 45 million SEK to AI Factory Mimer | Vinnova |
 | Regional opportunity near Malmö/Lund | 85,000+ private life science employees and 1,100+ companies in Medicon Valley | MVA |
 | Skåne has many life science SMEs | 820 companies/organisations, 560 core life science, 83% micro-sized | Life Science Barometer 2024 / MVA |
@@ -45,4 +50,3 @@ My location near Malmö and Lund makes it possible to target both technology com
 - `Jag kan erbjuda praktisk hjälp med...`
 - `Min målgrupp är...`
 - `Detta är relevant eftersom...`
-
