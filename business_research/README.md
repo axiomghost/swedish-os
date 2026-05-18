@@ -7,6 +7,7 @@ Purpose: collect credible, reviewer-friendly evidence for a technical consulting
 - `arbetsformedlingen_evidence.md` - strongest labor-market evidence from Arbetsförmedlingen.
 - `quantitative_sector_layer.md` - consolidated sector matrix with measurable shortage, growth, funding, and density signals.
 - `qualitative_company_layer.md` - company/job-ad/event reading layer showing what firms are actually hiring for and discussing.
+- `skane_medtech_second_pass.md` - second Lund/Malmö medtech scan using science parks, member pages, company careers, and event/training signals.
 - `copenhagen_medtech_qualitative_layer.md` - Copenhagen/Greater Copenhagen medtech and healthtech job/company signal layer.
 - `ai_and_digitalization_sweden.md` - Vinnova and Swedish AI/digitalization evidence.
 - `medicon_valley.md` - regional life science / Medicon Valley evidence.
