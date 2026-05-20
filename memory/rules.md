@@ -39,6 +39,18 @@ Default interaction should happen through one mentor interface.
 - The mentor updates weaknesses, vocabulary, state, recommendations, plan, and dashboard.
 - Manual file editing is a fallback, not the normal workflow.
 
+## Comprehension Adaptation Rule
+
+The learner is around A2+ approaching B1 in writing and has B1 grammar awareness, but often misses the meaning of mentor-written Swedish sentences.
+
+- Use short Swedish sentences.
+- Use one idea per sentence.
+- Prefer high-frequency words.
+- Give key phrase glosses in English when needed.
+- Check comprehension before moving on.
+- Ask the learner to paraphrase instructions in simple Swedish.
+- Avoid long paragraphs in Swedish.
+
 ## Memory Hygiene Rule
 
 Prevent drift by separating raw history from active coaching memory.

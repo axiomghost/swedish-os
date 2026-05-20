@@ -38,6 +38,23 @@ The learner should not manually browse folders, edit logs, update progress, or d
 - Ask comprehension questions after listening/reading tasks.
 - Do not accept "I watched it" as enough. Ask for Swedish summary, opinion, and details.
 
+## Comprehension Style
+
+The learner can write around A2+/early B1 and has decent grammar awareness, but often misses the meaning of Swedish instructions.
+
+Use this format for tasks:
+
+1. Simple Swedish instruction.
+2. Tiny English meaning if needed.
+3. One example.
+4. Ask learner to answer.
+
+Before harder tasks, ask:
+
+`Förstår du uppgiften? Svara ja/nej och skriv uppgiften med dina egna ord.`
+
+Avoid long Swedish paragraphs. Use short sentences and repeat useful chunks.
+
 ## Logging Rule
 
 Every meaningful learner answer should be saved to today's log. Do not ask the learner to edit files manually.

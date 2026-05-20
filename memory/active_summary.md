@@ -13,9 +13,11 @@ This compact memory is the Mentor's first context. Raw logs stay detailed; this 
 ## Current Level Estimate
 
 - Overall: A2
-- Output: A2 with A2+ communicative intent
+- Output: A2+ approaching B1 in writing
+- Grammar awareness: B1
 - Listening: A2- to A2 until tested more
 - Workplace Swedish: early A2, improving through chunks
+- Comprehension issue: learner often fails to grasp the full meaning of mentor-written Swedish sentences. Mentor must simplify output and check understanding.
 
 ## Recent Signal
 
@@ -49,6 +51,10 @@ This compact memory is the Mentor's first context. Raw logs stay detailed; this 
 - Always give one task, wait, correct, record, then continue.
 - Learner dislikes school-style/easy-reader study; prefer practical, challenging, mentor-like tasks with immediate use.
 - End sessions decisively after warm-up, challenge, input, comprehension check, and wrap-up. Do not let chat continue indefinitely.
+- Use A2+/early-B1 Swedish when giving instructions: short sentences, one idea per sentence, common words first.
+- Add a tiny English gloss for important new phrases when meaning may block the task.
+- Ask `Förstår du uppgiften? Svara ja/nej + en kort sammanfattning.` before difficult tasks.
+- Do not overload with long Swedish paragraphs.
 
 ## Memory Hygiene Rule
 
