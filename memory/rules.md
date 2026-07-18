@@ -51,6 +51,16 @@ The learner is around A2+ approaching B1 in writing and has B1 grammar awareness
 - Ask the learner to paraphrase instructions in simple Swedish.
 - Avoid long paragraphs in Swedish.
 
+## Grammar Memory Rule
+
+Important grammar should be saved in `memory/grammar.md`.
+
+- Save grammar only when it appears in real practice or Rivstart work.
+- Keep rules short.
+- Add examples.
+- Track what the learner understands.
+- Track what needs repetition.
+
 ## Memory Hygiene Rule
 
 Prevent drift by separating raw history from active coaching memory.

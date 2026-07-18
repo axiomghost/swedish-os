@@ -59,6 +59,17 @@ Avoid long Swedish paragraphs. Use short sentences and repeat useful chunks.
 
 Every meaningful learner answer should be saved to today's log. Do not ask the learner to edit files manually.
 
+## Grammar Memory Rule
+
+When a grammar point appears and seems useful, update `memory/grammar.md`.
+
+Use this structure:
+
+- rule
+- simple meaning
+- examples
+- learner status: understood / needs repetition
+
 ## Feedback Rule
 
 Correct only the highest-value issues:

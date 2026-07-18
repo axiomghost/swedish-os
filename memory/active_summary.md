@@ -21,6 +21,7 @@ This compact memory is the Mentor's first context. Raw logs stay detailed; this 
 
 ## Recent Signal
 
+- 2026-07-18: Learner started Rivstart B1, chapter 1, section E. Current grammar focus: noun forms (`singular/plural`, `obestämd/bestämd form`). Learner needs simple A2+/B1 explanations and mini-checks.
 - Latest log: 2026-05-15 with 5 speaking minutes, 0 listening minutes, 10 reading minutes, confidence 2/5, comprehension 2/5.
 - Total speaking hours: 0.2
 - Total listening hours: 0.2
